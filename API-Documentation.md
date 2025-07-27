@@ -37,4 +37,4 @@ Ex-
 - ### [Reading List](Reading-List)
 - ### [Blogs](Blogs)
 - ### [Discussions](Discussions)
-- ### [Chats](Chats)
+- ### [Character Chats](Character-Chats)

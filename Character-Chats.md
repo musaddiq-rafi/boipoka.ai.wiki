@@ -1,4 +1,4 @@
-## Chat Routes
+## Character Chat Routes
 
 ### List User's Chats
 
